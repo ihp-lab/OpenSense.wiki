@@ -18,6 +18,8 @@ In some rare cases, the layout of component status controls may be overlapped wi
 
 # Gaze Calibrator
 
+
+
 # OpenSmile Converter
 
 It can convert selected openSMILE configuration to a OpenSense compatible format.
