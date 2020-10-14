@@ -24,19 +24,25 @@ If you clone this repository by downloading a zip file, some files will be repla
 If you clone by a git client without Git LFS extension, the clone process will report an error.
 
 Click `Initialize Git LFS` if this window pops out.
-
 [[images/github desktop git lfs.png]]
 
 # Build
 
 Open the file `OpenSense.sln` with Visual Studio.
-You may see security warnings like this. [[images/visual studio security warning.png]]
-If a retarget dialog is shown, select `No Upgrade` for all. [[images/visual studio retarget project.png]].
+
+You may see security warnings like this. 
+[[images/visual studio security warning.png]]
+
+If a retarget dialog is shown, select `No Upgrade` for all.
+[[images/visual studio retarget project.png]].
+
 Select project `OpenSense` and set it to be the startup project (by right click on it and click `Set as Startup Project`).
+
 Build the solution.
 
 # Run
 
 Once you successfully build OpenSense, you may run it.
 
-If you see a runtime error like this [[images/kinect sdk not installed.png]], you need to install Kinect SDK.
+You need to install Kinect SDK, if you see a runtime error like this.
+[[images/kinect sdk not installed.png]]
