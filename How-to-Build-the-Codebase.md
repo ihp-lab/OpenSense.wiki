@@ -38,7 +38,7 @@ If a retarget dialog is shown, select `No Upgrade` for all.
 
 Select project `OpenSense` and set it to be the startup project (by right click on it and click `Set as Startup Project`).
 
-Build the solution.
+Then you can build the solution.
 
 # Run
 
