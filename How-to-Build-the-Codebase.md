@@ -5,6 +5,7 @@ Currently, all functions of OpenSense comes with a single Windows application. T
 # Environment
 
 + Windows 10 x64
++ CUDA support (for OpenPose component)
 
 # Prerequisites
 
