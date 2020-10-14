@@ -18,19 +18,20 @@ Currently, all functions of OpenSense comes with a single Windows application. T
 
 # Clone
 
-Please clone this repository with [GitHub Desktop](https://desktop.github.com/), or a git client with Git Large File Storage (Git LFS) extension installed.
+Please clone this repository with [GitHub Desktop](https://desktop.github.com/), or a git client with Git Large File Storage ([Git LFS](https://git-lfs.github.com/)) extension installed.
 
 If you clone this repository by downloading a zip file, some files will be replaced by placeholder files, which may lead to build failure.
 If you clone by a git client without Git LFS extension, the clone process will report an error.
 
 Click `Initialize Git LFS` if this window pops out.
-![git lfs](images/github desktop git lfs.png)
+
+[[images/github desktop git lfs.png]]
 
 # Build
 
 Open the file `OpenSense.sln` with Visual Studio.
-You may see security warnings![security warning](images/visual studio security warning.png).
-If a retarget dialog is shown, select `No Upgrade` for all. ![retarget](images/visual studio retarget project .png).
+You may see security warnings like this. [[images/visual studio security warning.png]]
+If a retarget dialog is shown, select `No Upgrade` for all. [[images/visual studio retarget project.png]].
 Select project `OpenSense` and set it to be the startup project (by right click on it and click `Set as Startup Project`).
 Build the solution.
 
@@ -38,4 +39,4 @@ Build the solution.
 
 Once you successfully build OpenSense, you may run it.
 
-If you see a runtime error like this ![kinect not installed](images/kinect sdk not installed.png), you need to install Kinect SDK.
+If you see a runtime error like this [[images/kinect sdk not installed.png]], you need to install Kinect SDK.
