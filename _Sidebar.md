@@ -10,3 +10,7 @@
 + [[Gaze to Display Coordinate Converter]]
 + [[Delivery Policies]]
 + [[Join Operator]]
+
+# Components
+
++ [[Add a New Component]]
