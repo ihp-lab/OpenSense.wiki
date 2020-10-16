@@ -7,4 +7,6 @@
 
 # Windows App Topics
 
-*To be added*
++ [[Gaze to Display Coordinate Converter]]
++ [[Delivery Policies]]
++ [[Join Operator]]
