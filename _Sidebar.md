@@ -13,4 +13,4 @@
 
 # Components
 
-+ [[Add a New Component]]
++ [[How to Add a New Component]]
