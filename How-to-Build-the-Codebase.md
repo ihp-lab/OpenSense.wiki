@@ -2,7 +2,7 @@
 
 Currently, all functions of OpenSense comes with a single Windows application. To successfully run OpenSense, all the dependency requirements need to be satisfied.
 
-We are modularizing OpenSense, so that:
+We are modularizing OpenSense (under [`dev`](https://github.com/intelligent-human-perception-laboratory/OpenSense/tree/dev) branch), so that:
 + Users can install only functions they need
 + OpenSense can be run either as an application or a library
 + New modules can be added easily
