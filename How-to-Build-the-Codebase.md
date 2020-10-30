@@ -1,6 +1,12 @@
 # Notice
 
-Currently, all functions of OpenSense comes with a single Windows application. To successfully run OpenSense, all the dependency requirements need to be satisfied. We plan to further separate OpenSense into parts, so that you can choose the parts that you need, and multi-platform can be supported.
+Currently, all functions of OpenSense comes with a single Windows application. To successfully run OpenSense, all the dependency requirements need to be satisfied.
+
+We are modularizing OpenSense, so that:
++ Users can install only functions they need
++ OpenSense can be run either as an application or a library
++ New modules can be added easily
++ Multi-platform can be supported
 
 # Environment
 
