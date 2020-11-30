@@ -1,5 +1,3 @@
-# [[Home]]
-
 # Getting Started
 
 + [[How to Build the Codebase]]
