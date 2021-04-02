@@ -20,6 +20,7 @@ We are modularizing OpenSense (under [`dev`](https://github.com/intelligent-huma
     + Desktop development with C++ (Workload)
     + .NET Framework 4.8 targeting pack (Individual Component)
     + MSVC v141 - VS 2017 C++ x64/x86 build tools (Individual Component)
+    + Windows 10 SDK (10.0.17763.0) (Individual Component)
 + [Kinect for Windows SDK 2.0](https://www.microsoft.com/en-us/download/details.aspx?id=44561)
 + [GitHub Desktop](https://desktop.github.com/) (optional)
 
